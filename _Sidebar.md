@@ -13,10 +13,6 @@
   - [Matrizes e Listas](#matrizes-e-listas)
   - [Pequenos Desafios](#pequenos-desafios)
 
-- **Exemplos de Uso**
-  - [Cálculo de Áreas](#cálculo-de-áreas)
-  - [Conversões de Unidades](#conversões-de-unidades)
-  - [Jogo da Velha](#jogo-da-velha)
-  - [Pontuação em Basquete](#pontuação-em-basquete)
+
 
 
